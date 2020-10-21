@@ -23,7 +23,7 @@ https://riptutorial.com/ruby-on-rails/example/6137/change-an-existing-column-s-t
 > - rake db:migrate:status
 > - rake db:migrate VERSION=20080906120000
 
-## Remove depracy warnings
+## Remove deprecacy warnings
 
 - rvm install 2.5.0
 - rvm use 2.5.0
